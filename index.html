@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plagiarism Detection System</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container fade-in">
+    <h1>🔎 Plagiarism Detection System</h1>
+
+    <div class="card input-section">
+      <div>
+        <h3>Document 1</h3>
+        <textarea id="text1" placeholder="Paste or type your first document..."></textarea>
+      </div>
+      <div>
+        <h3>Document 2</h3>
+        <textarea id="text2" placeholder="Paste or type your second document..."></textarea>
+      </div>
+    </div>
+
+    <button class="btn" onclick="checkPlagiarism()">Check Similarity</button>
+
+    <div id="result" class="fade-in"></div>
+
+    <h2>Highlighted Matches</h2>
+    <div class="highlight-section">
+      <div class="card">
+        <h3>Document 1</h3>
+        <div id="highlight1" class="highlight-box"></div>
+      </div>
+      <div class="card">
+        <h3>Document 2</h3>
+        <div id="highlight2" class="highlight-box"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

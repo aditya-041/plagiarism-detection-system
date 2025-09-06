@@ -1,0 +1,170 @@
+/* Global Styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #f8fafc;
+}
+
+h2 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+/* Cards */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Textareas */
+textarea {
+  width: 100%;              /* Fill the parent card */
+  min-width: 400px;         /* Ensure good width */
+  max-width: 600px;         /* Prevent from being too wide */
+  height: 300px;            /* Good height */
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  resize: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+  transition: 0.3s ease;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  align-items: flex-start;
+  gap: 40px;                 /* Space between boxes */
+  margin-bottom: 30px;
+  flex-wrap: wrap;           /* Responsive for smaller screens */
+}
+
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+textarea:focus {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.7);
+}
+
+/* Button */
+.btn {
+  display: block;
+  margin: auto;
+  padding: 14px 35px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.8);
+}
+
+/* Result */
+#result {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  text-align: center;
+  font-weight: 600;
+  color: #facc15;
+}
+
+/* Highlight Section */
+/* Highlight Section */
+.highlight-section {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  align-items: flex-start;
+  gap: 40px;                 /* Space between Document 1 & 2 */
+  margin-top: 20px;
+  flex-wrap: wrap;           /* Responsive for smaller screens */
+}
+
+/* Highlight Boxes */
+.highlight-box {
+  flex: 1;
+  min-width: 400px;          /* Wider */
+  max-width: 600px;          /* Not too wide */
+  min-height: 250px;         /* Taller */
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  line-height: 1.6;
+  font-size: 15px;
+  color: #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Highlighted Words */
+.marked {
+  background: linear-gradient(90deg, #fde047, #facc15);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #1e293b;
+  box-shadow: 0 0 8px rgba(250, 204, 21, 0.8);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 1.2s ease-in-out;
+}
